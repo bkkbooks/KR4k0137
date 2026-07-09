@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR4k0137/v1
+canonical_location: https://kanripo.org/bkk/KR4k0137/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0137_000.yaml, hash: 'sha256:811132e71e14c7dce6574058302f2cccce09ce51932e2c8a376e5b51e937c1fd'}
+  - {seq: 1, filename: KR4k0137_001.yaml, hash: 'sha256:d581a4735d218c8c175e04640bca3542566b97e5f9f7afb51e01601e7b87f02b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0137_000.markers.yaml, hash: 'sha256:13b6d919232a5de0f9df349c3ba8c62fe1e33248614695ce80f7c9d5907aec26'}
+  - {seq: 1, role: markers, filename: assets/KR4k0137_001.markers.yaml, hash: 'sha256:978dc12c225d816a2fb741c62c7c2fb9df5c76fc1eaa5651320daddf73a24d56'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0137_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 80269
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0137_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 9985
+  label: 第二十二回舞鳳凰三星共照
+  type: section
+  level: 1
+metadata:
+  title: 紅樓夢影
+  identifiers:
+    krp: KR4k0137
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0137.xml
+  edition:
+    short: bkk
+hash: sha256:72f7e33295b0721e758feae6ac2d914776325de3c61d38d1debe270f51fc9eef
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
